@@ -64,3 +64,5 @@ CSS variables are defined in `:root` (light) and overridden in `[data-theme="dar
 ### PDF documents
 
 Drop files into `documents/` using these names: `Maxwell_Rosen_Resume.pdf`, `cv.pdf`. The professional page lazy-loads iframes when Preview is clicked and shows a "File not found" message if missing.
+
+**Resume PDF title:** the resume's built-in PDF title (document metadata, shown in the browser tab when the PDF is opened) must always be exactly `Maxwell_Rosen_Resume`. Whenever `documents/Maxwell_Rosen_Resume.pdf` is replaced, check the title (`mdls -name kMDItemTitle <file>` or `strings <file> | grep Title`) and reset it if the new file carries something else (e.g. "Maxwell_Rosen_Resume - no summary"). No pypdf/qpdf/exiftool is installed; set it with a short Swift script using PDFKit (`PDFDocument.documentAttributes[.titleAttribute]`, then `write(to:)`).

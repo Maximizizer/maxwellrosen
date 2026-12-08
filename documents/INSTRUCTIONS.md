@@ -23,3 +23,8 @@ on the Professional page — no code changes needed.
 ## To update a document
 
 Simply replace the file with a new one using the same filename.
+
+**Resume title:** the resume PDF's built-in title (shown in the browser tab when
+it's opened) must always be exactly `Maxwell_Rosen_Resume`. Exported resumes
+often carry a different title (e.g. "Maxwell_Rosen_Resume - no summary"), so
+check and fix it every time you replace `Maxwell_Rosen_Resume.pdf`.

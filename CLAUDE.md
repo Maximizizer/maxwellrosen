@@ -63,4 +63,4 @@ CSS variables are defined in `:root` (light) and overridden in `[data-theme="dar
 
 ### PDF documents
 
-Drop files into `documents/` using these names: `resume.pdf`, `cv.pdf`. The professional page lazy-loads iframes when Preview is clicked and shows a "File not found" message if missing.
+Drop files into `documents/` using these names: `Maxwell_Rosen_Resume.pdf`, `cv.pdf`. The professional page lazy-loads iframes when Preview is clicked and shows a "File not found" message if missing.

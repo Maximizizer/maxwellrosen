@@ -5,7 +5,7 @@ Drop your PDF files into this folder using these exact filenames:
 | File | Purpose |
 |------|---------|
 | `personal-statement.pdf` | Personal statement |
-| `resume.pdf` | Resume |
+| `Maxwell_Rosen_Resume.pdf` | Resume |
 | `cv.pdf` | Curriculum vitae |
 | `rec-letter-1.pdf` | First recommendation letter |
 | `rec-letter-2.pdf` | Second recommendation letter |
